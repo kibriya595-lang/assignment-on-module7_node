@@ -1,0 +1,144 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>AI Prompt App</title>
+
+    <style>
+        body {
+            margin: 0;
+            padding: 0;
+            min-height: 100vh;
+            font-family: Arial, Helvetica, sans-serif;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            background-color: #000011;
+        }
+
+        .container {
+            width: 700px;
+            padding: 20px;
+            border: 1.5px solid #007bff36;
+            border-radius: 10px;
+            position: fixed;
+            display: flex;
+            flex-direction: column;
+            justify-content: space-between;
+            align-items: center;
+            gap: 20px;
+            background-color: #c9c6ff1c;
+            box-shadow: 0px 4px 8px rgba(0, 0, 0, 0.1);
+        }
+
+        .result-area {
+            width: 100%;
+            height: 250px;
+            border-radius: 10px;
+            margin: auto;
+            border: 1px solid #f4f6f912;
+            background-image: linear-gradient(to left, #6f00ffa3, rgb(0, 102, 255));
+            color: #fff;
+            display: flex;
+            justify-content: end;
+        }
+
+        .result-box {
+            font-size: 18px;
+            background-color: #000000c7;
+            width: 99.4%;
+            height: 100%;
+            border-radius: 10px;
+            overflow: auto;
+        }
+
+        .result {
+            padding: 20px;
+        }
+
+        h1 {
+            align-items: center;
+            color: cyan;
+        }
+
+        .prompt-form {
+            width: 100%;
+            margin: auto;
+            height: auto;
+            border-radius: 5px;
+            display: flex;
+            flex-direction: column;
+            justify-content: center;
+            align-content: center;
+            gap: 10px;
+        }
+
+        .input-promt {
+            height: 60px;
+            font-size: 18px;
+            padding: 10px;
+            border-radius: 10px;
+            border: 1.5px solid #f9f9fb30;
+            background: none;
+            color: lightgray;
+            outline: none;
+        }
+
+        .input-promt:focus {
+            border: 1.5px solid #00ccff78;
+            box-shadow: 0px 0px 20px #00ccff2c;
+        }
+
+        .input-promt:hover {
+            box-shadow: 0px 0px 10px #00ccff2c;
+        }
+
+        .submit-btn {
+            padding: 10px;
+            font-size: 16px;
+            cursor: pointer;
+            background-color: #007bff;
+            color: #fff;
+            border: none;
+            outline: none;
+            border-radius: 10px;
+
+        }
+
+        .submit-btn:hover {
+            background-color: #0064cf;
+        }
+    </style>
+</head>
+
+<body>
+
+    <div class="container">
+
+        <h1> AI Promt Web Aplication </h1>
+
+        <div class="result-area">
+            <div class="result-box">
+                <div class="result">
+                    __RESULT__
+                </div>
+            </div>
+        </div>
+
+        <form action="/ai" method="POST" class="prompt-form">
+
+            <textarea class="input-promt" name="prompt" placeholder="Write your prompt here..." required></textarea>
+
+            <button class="submit-btn" type="submit">
+                ➤ Generate Response
+            </button>
+
+        </form>
+
+    </div>
+
+</body>
+
+</html>
